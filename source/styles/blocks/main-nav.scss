@@ -1,6 +1,4 @@
-// Блок навигации внутри header
 .main-nav {
-  /* Навигация без JS: на мобильных список скрыт, показана иконка бургера. */
   display: block;
   position: absolute;
   top: 0;
@@ -32,16 +30,82 @@
   padding: 0;
   border: none;
   background-color: transparent;
+  background-image: linear-gradient($black, $black);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 24px 2px;
+  transition: background-size 0.25s ease;
   cursor: pointer;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 24px;
+    height: 2px;
+    background-color: $black;
+    transition: transform 0.25s ease, top 0.25s ease, bottom 0.25s ease;
+  }
+
+  &::before {
+    top: 0;
+  }
+
+  &::after {
+    bottom: 0;
+  }
 
   @include tablet {
     display: none;
   }
 
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+  &:hover,
+  &:focus-visible,
+  &:active {
+    background-size: 0 2px;
+
+    &::before {
+      top: 8px;
+      transform: rotate(45deg);
+    }
+
+    &::after {
+      bottom: 8px;
+      transform: rotate(-45deg);
+    }
+  }
+}
+
+.main-nav--nojs .main-nav__list {
+  @media (max-width: 767px) {
+    display: block;
+  }
+}
+
+.main-nav--closed .main-nav__list {
+  @media (max-width: 767px) {
+    display: none;
+  }
+}
+
+.main-nav--opened .main-nav__list {
+  @media (max-width: 767px) {
+    display: block;
+  }
+}
+
+.main-nav--opened .main-nav__toggle {
+  background-size: 0 2px;
+
+  &::before {
+    top: 8px;
+    transform: rotate(45deg);
+  }
+
+  &::after {
+    bottom: 8px;
+    transform: rotate(-45deg);
   }
 }
 

@@ -1,10 +1,10 @@
 <!doctype html>
 <html class="page" lang="ru">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Кэт энерджи</title>
-    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/styles.css">
   </head>
   <body class="page-body">
     <header class="page-header page-header--index">
@@ -18,28 +18,34 @@
               media="(min-width: 1440px)"
               srcset="img/svg/logo-desktop.svg"
               type="image/svg+xml"
-            />
+            >
 
             <source
               media="(min-width: 768px)"
               srcset="img/svg/logo-tablet.svg"
               type="image/svg+xml"
-            />
+            >
 
             <img
               src="img/svg/logo-mobile.svg"
               alt="Белый кот в рыжей суперодежде"
-              width="200"
-              height="80"
-            />
+              width="33"
+              height="38"
+            >
           </picture>
+          <img
+            class="page-header__logo-title"
+            src="img/svg/cat-logo.svg"
+            width="101"
+            height="18"
+            alt="CAT ENERGY"
+          >
         </a>
         <nav class="main-nav">
-          <button class="main-nav__toggle" type="button"  aria-controls="main-nav-list" aria-label="Открыть меню">
-            <img src="img/svg/burger-menu.svg" width="24" height="18" alt="Меню">
+          <button class="main-nav__toggle" type="button" aria-controls="main-nav-list" aria-label="Открыть меню">
             <span class="visually-hidden">Открыть меню</span>
           </button>
-          <ul class="main-nav__list main-nav__list--index"  >
+          <ul class="main-nav__list main-nav__list--index" id="main-nav-list">
             <li class="main-nav__item">
               <a class="main-nav__link main-nav__link--active" href="#">
                 Главная
@@ -59,26 +65,22 @@
         <div class="container promo__container">
           <h2 class="promo__title">Функциональное <br> питание для котов</h2>
           <p class="promo__text">Занялся собой? Займись котом!</p>
- <picture>
-  <source type="image/png" media="(min-width: 1440px)"
-          srcset="img/raster/index-can-desktop@1x.png 1x, img/raster/index-can-desktop@2x.png 2x">
-
-  <source type="image/jpeg" media="(min-width: 768px)"
-          srcset="img/raster/index-can-tablet@1x.jpg 1x, img/raster/index-can-tablet@2x.jpg 2x">
-
-  <img class="promo__image"
-       src="img/raster/index-can-mobile@1x.png"
-       srcset="img/raster/index-can-mobile@2x.png 2x"
-       alt="Порция питания Cat Energy PRO с курицей"
-       width="708"
-       height="608">
-</picture>
+          <picture>
+            <source type="image/png" media="(min-width: 1440px)" srcset="img/raster/index-can-desktop@1x.png 1x, img/raster/index-can-desktop@2x.png 2x">
+            <source type="image/jpeg" media="(min-width: 768px)" srcset="img/raster/index-can-tablet@1x.jpg 1x, img/raster/index-can-tablet@2x.jpg 2x">
+                <img class="promo__image"
+                  src="img/raster/index-can-mobile@1x.png"
+                  srcset="img/raster/index-can-mobile@2x.png 2x"
+              width="280"
+              height="270"
+                  alt="Порция питания Cat Energy PRO с курицей">
+          </picture>
 
           <a class=" promo__button button" href="catalog.html">Подобрать программу</a>
         </div>
       </section>
 
-      <section class="program">
+<section class="program">
         <div class="container program__container">
           <h2 class="visually-hidden">Программа питания</h2>
           <ul class="program__list">
@@ -134,7 +136,7 @@
             </li>
             <li class="advantages__item advantages__item--icon-4">
               <p>
-                Уже через месяц наслаждайтесь изменениями к лучшему&nbsp;<br />
+                Уже через месяц наслаждайтесь изменениями к лучшему&nbsp;<br>
                 вашего питомца!
               </p>
             </li>
@@ -149,11 +151,11 @@
             <p class="example__text">
               Борис сбросил 5 кг за 2 месяца, просто заменив свой обычный корм
               на Cat Energy Slim. Отличный результат без изнуряющих тренировок!
-              При этом он не менял своих привычек и&nbsp;<br />по-прежнему спит
+              При этом он не менял своих привычек и&nbsp;<br>по-прежнему спит
               по 16 часов в день.
             </p>
 
-           <div class="example__statistics">
+            <div class="example__statistics">
               <div class="example__progress-list">
                 <div class="example__progress">
                   <span class="example__progress-result example__progress-result--block-1">
@@ -164,7 +166,7 @@
                   </span>
                 </div>
 
-                <div class="example__progress">
+<div class="example__progress">
                   <span class="example__progress-result example__progress-result--block-2">
                     60 дней
                   </span>
@@ -173,8 +175,6 @@
                   </span>
                 </div>
               </div>
-          </div>
-
               <p class="example__price-text">
                 Затраты на питание:
                 <span class="example__price-value">15 000 руб.</span>
@@ -210,18 +210,18 @@
       </section>
     </main>
 
-    <footer class="page-footer">
+   <footer class="page-footer">
       <section class="container page-footer__contacts contacts">
         <div class="container">
           <h2 class="visually-hidden">Контакты</h2>
           <div class="contacts__wrapper">
             <p class="contacts__text">
-              Приглашаем <br />
+              Приглашаем <br>
               к сотрудничеству дилеров!
             </p>
             <p class="contacts__address">
-              ул. Большая <br />
-              Конюшенная, д. 19/8 <br />
+              ул. Большая <br>
+              Конюшенная, д. 19/8 <br>
               <span>Санкт-Петербург</span>
             </p>
           </div>
@@ -229,17 +229,15 @@
 
         <div class="contacts__container">
           <h2 class="visually-hidden">Карта</h2>
-          <!-- <iframe
+         <iframe
             class="contacts__interactive-map"
-            id="map"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.58095197757!2d30.319410323390894!3d59.93909537160517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310fca145cc1%3A0x42b32648d8238007!2z0JHQvtC70YzRiNCw0Y8g0JrQvtC90Y7RiNC10L3QvdCw0Y8g0YPQuy4sIDE5LzgsINCh0LDQvdC60YIt0J_QtdGC0LXRgNCx0YPRgNCzLCAxOTExODY!5e0!3m2!1sru!2sru!4v1603140540112!5m2!1sru!2sru"
+            src="https://maps.google.com/maps?q=59.939095,30.319410&z=15&hl=ru&output=embed"
             width="320"
             height="362"
-            allowfullscreen
+
             title="Офис компании по адресу ул. Большая Конюшенная 19/8, Санкт-Петербург"
           >
-          </iframe> -->
-          <div class="contacts__map-placeholder"></div>
+          </iframe>
         </div>
       </section>
 
@@ -258,7 +256,7 @@
               width="100"
               height="44"
               alt="CAT ENERGY"
-            />
+            >
           </a>
 
           <div class="page-footer__social social">
@@ -273,10 +271,10 @@
                   <span class="visually-hidden">Вконтакте</span>
                   <img
                     src="img/svg/vk-icon.svg"
-                    width="24"
-                    height="24"
+                    width="28"
+                    height="22"
                     alt="VK"
-                  />
+                  >
                 </a>
               </li>
               <li class="social__item">
@@ -288,10 +286,10 @@
                   <span class="visually-hidden">Ютуб</span>
                   <img
                     src="img/svg/youtube-icon.svg"
-                    width="24"
-                    height="24"
+                    width="28"
+                    height="22"
                     alt="YouTube"
-                  />
+                  >
                 </a>
               </li>
               <li class="social__item">
@@ -303,10 +301,10 @@
                   <span class="visually-hidden">Телеграм</span>
                   <img
                     src="img/svg/tg-icon.svg"
-                    width="24"
-                    height="24"
+                    width="28"
+                    height="22"
                     alt="Telegram"
-                  />
+                  >
                 </a>
               </li>
             </ul>
@@ -316,11 +314,11 @@
             <span class="page-footer__copyright-name">HTML Academy</span>
             <img
               class="page-footer__copyright-icon"
-              src="img/svg/htmlacademy-icon.svg"
-              width="27"
+              src="img/svg/logo-footer.svg"
+              width="28"
               height="35"
-              alt="HTML Academy"
-            />
+              alt="Логотип HTML Academy"
+            >
           </a>
         </div>
       </section>

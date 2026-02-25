@@ -29,15 +29,14 @@ $gradient: linear-gradient(rgba(104, 183, 56, 0.85) 50%, rgba(104, 183, 56, 0.85
 }
 
 .page-header__container {
-  /* Контейнер хедера — делаем позиционированным, чтобы абсолютные
-     элементы внутри (например, `.main-nav`) могли опираться на него. */
+
   position: relative;
 
   @include tablet {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 19px; // отступ от блока page-header наверх
+    padding-top: 19px;
     padding-bottom: 20px;
   }
 
@@ -72,13 +71,15 @@ $gradient: linear-gradient(rgba(104, 183, 56, 0.85) 50%, rgba(104, 183, 56, 0.85
   margin: auto;
   position: absolute;
   inset: 5px 0 0;
+  width: 101px;
+  height: 18px;
 
   @include tablet {
     display: none;
   }
 }
 
-.page-header__logo img {
+.page-header__logo picture img {
   width: 33px;
   height: 38px;
 

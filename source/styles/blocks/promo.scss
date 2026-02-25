@@ -1,25 +1,39 @@
 .promo {
-  background-size: cover;
-  background-position: center;
-  background-image:
-    $gradient,
-    url("../img/raster/index-background-mobile-cat@1x.jpg");
-  background-repeat: no-repeat;
-  background-color: rgba(104, 183, 56, 0.85);
-  height: 302px;
   position: relative;
-  margin-bottom: 200px;
+  margin-bottom: 0;
 
-  @include retina() {
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 302px;
+    background-size: cover;
+    background-position: center;
     background-image:
       $gradient,
-      url("../img/raster/index-background-mobile-cat@2x.jpg");
+      url("../img/raster/index-background-mobile-cat@1x.jpg");
+    background-repeat: no-repeat;
+    background-color: rgba(104, 183, 56, 0.85);
+    z-index: 0;
+  }
+
+  @include retina() {
+    &::after {
+      background-image:
+        $gradient,
+        url("../img/raster/index-background-mobile-cat@2x.jpg");
+    }
   }
 
   @include tablet {
     position: relative;
-    background: none;
-    height: auto;
+
+    &::after {
+      display: none;
+    }
+
     padding-bottom: 526px;
     margin-bottom: 0;
   }
@@ -32,6 +46,8 @@
 }
 
 .promo__container {
+  position: relative;
+  z-index: 1;
   padding-top: 28px;
   margin-bottom: 22px;
 
@@ -68,21 +84,6 @@
   }
 }
 
-@media (max-width: 767px) {
-  .promo__button {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: -48%;
-    width: 100%;
-    max-width: 280px;
-    z-index: 2;
-  }
-
-  .promo__container {
-    margin-bottom: 115px;
-  }
-}
 
 .promo__title {
   @include caption;
@@ -141,59 +142,25 @@
 }
 
 .promo__image {
-  display: none;
+  display: block;
   margin: 0 auto;
   margin-bottom: 4px;
+  width: 280px;
+  height: 270px;
 
   @include tablet {
-    display: block;
     position: absolute;
     top: 237px;
     left: -1px;
     right: 0;
     margin-bottom: 0;
+    width: auto;
+    height: auto;
     z-index: -1;
   }
 
   @include desktop {
     top: 4px;
     right: -229px;
-  }
-}
-
-.promo::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%) translateY(40%);
-  bottom: -10%;
-  width: 260px;
-  height: 270px;
-  background-image: url("../img/raster/index-can-mobile@1x.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-  z-index: 1;
-}
-
-@include retina() {
-  .promo::before {
-    background-image: url("../img/raster/index-can-mobile@2x.png");
-  }
-}
-
-@include tablet {
-  .promo::before {
-    display: none;
-  }
-
-  .promo__button {
-    margin-top: 0;
-  }
-}
-
-@include desktop {
-  .promo::before {
-    display: none;
   }
 }

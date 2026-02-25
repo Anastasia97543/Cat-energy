@@ -1,5 +1,5 @@
 .program__container {
-  margin-bottom: 27px; // отступ между блоком program и блоком advantages
+  margin-bottom: 27px; // РѕС‚СЃС‚СѓРї РјРµР¶РґСѓ Р±Р»РѕРєРѕРј program Рё Р±Р»РѕРєРѕРј advantages
 
   @include tablet {
     margin-bottom: 48px;
@@ -22,10 +22,10 @@
 .program__item {
   position: relative;
   background-color: $gray;
-  padding-top: 30px; // отступ для заголовков
+  padding-top: 30px; // РѕС‚СЃС‚СѓРї РґР»СЏ Р·Р°РіРѕР»РѕРІРєРѕРІ
   padding-left: 20px;
   padding-right: 20px;
-  margin-bottom: 20px; // отступ между элементами
+  margin-bottom: 20px; // РѕС‚СЃС‚СѓРї РјРµР¶РґСѓ СЌР»РµРјРµРЅС‚Р°РјРё
 
   &:last-child {
     margin-bottom: 0;
