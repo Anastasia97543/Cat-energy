@@ -1,5 +1,5 @@
 .program__container {
-  margin-bottom: 27px; // РѕС‚СЃС‚СѓРї РјРµР¶РґСѓ Р±Р»РѕРєРѕРј program Рё Р±Р»РѕРєРѕРј advantages
+  margin-bottom: 27px;
 
   @include tablet {
     margin-bottom: 48px;
@@ -22,10 +22,10 @@
 .program__item {
   position: relative;
   background-color: $gray;
-  padding-top: 30px; // РѕС‚СЃС‚СѓРї РґР»СЏ Р·Р°РіРѕР»РѕРІРєРѕРІ
+  padding-top: 30px;
   padding-left: 20px;
   padding-right: 20px;
-  margin-bottom: 20px; // РѕС‚СЃС‚СѓРї РјРµР¶РґСѓ СЌР»РµРјРµРЅС‚Р°РјРё
+  margin-bottom: 20px;
 
   &:last-child {
     margin-bottom: 0;
