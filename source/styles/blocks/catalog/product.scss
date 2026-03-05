@@ -15,7 +15,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 50%;
+  width: 100%;
   outline: none;
 
   @include tablet {
@@ -126,12 +126,28 @@
   display: block;
 }
 
+@include desktop {
+  .product__image-wrapper--item-1 .product__image,
+  .product__image-wrapper--item-3 .product__image,
+  .product__image-wrapper--item-5 .product__image,
+  .product__image-wrapper--item-7 .product__image {
+    width: 160px;
+    height: 172px;
+  }
+
+  .product__image-wrapper--item-2 .product__image,
+  .product__image-wrapper--item-4 .product__image,
+  .product__image-wrapper--item-6 .product__image {
+    width: 168px;
+    height: 200px;
+  }
+}
+
 .product__title {
   @include caption;
   font-family: $oswald;
   font-size: 16px;
   line-height: 20px;
-  width: 57%;
   margin-bottom: 14px;
   color: $special-gray;
 
@@ -167,7 +183,7 @@
   font-size: 12px;
   line-height: 16px;
 
-  dd {
+  .product__info-value {
     display: flex;
     justify-content: flex-end;
     margin: 0;
@@ -179,8 +195,8 @@
     margin-bottom: 33px;
     font-size: 16px;
 
-    dd,
-    dt {
+    .product__info-value,
+    .product__info-label {
       border-bottom: 1px solid $light-gray;
       padding-top: 8px;
       padding-bottom: 7px;
@@ -207,7 +223,7 @@
     min-height: 30px;
     top: 25px;
     left: 50%;
-    transform: translateX(-50%) translateZ(0);
+    transform: translateX(-50%);
     background-image: url("../img/svg/plus.svg");
     background-repeat: no-repeat;
     background-position: center;

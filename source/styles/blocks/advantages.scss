@@ -1,12 +1,12 @@
 .advantages__container {
-  margin-bottom: 42px; // РѕС‚СЃС‚СѓРї РјРµР¶РґСѓ Р±Р»РѕРєРѕРј advantages Рё Р±Р»РѕРєРѕРј example
+  margin-bottom: 62px; // отступ между блоком advantages и блоком example
 
   @include tablet {
-    margin-bottom: 99px;
+    margin-bottom: 120px;
   }
 
   @include desktop {
-    margin-bottom: 64px;
+    margin-bottom: 120px;
   }
 }
 
@@ -57,8 +57,11 @@
 }
 
 @include tablet {
+  .advantages__list {
+    counter-reset: advantages;
+  }
+
   .advantages__item {
-    width: 76%;
     padding-top: 0;
     padding-left: 0;
 
@@ -75,13 +78,25 @@
     br {
       display: block;
     }
+
+    &::before {
+      position: absolute;
+      top: -130px;
+      left: 122px;
+      z-index: -1;
+      font-family: $oswald;
+      font-size: 280px;
+      font-weight: 400;
+      color: $ultra-gray;
+      line-height: 280px;
+      counter-increment: advantages;
+      content: counter(advantages);
+    }
   }
 }
 
 @include desktop {
   .advantages__item {
-    width: 25%;
-
     &:nth-child(1),
     &:nth-child(2) {
       margin-bottom: 0;
@@ -93,13 +108,13 @@
   margin: 0;
 
   @include tablet {
-    min-width: 205px;
+    max-width: 205px;
     font-size: 16px;
     line-height: 24px;
   }
 
   @include desktop {
-    min-width: 255px;
+    max-width: 255px;
   }
 }
 
@@ -143,37 +158,4 @@
 
 .advantages__item--icon-4::after {
   background-image: url("../img/svg/advantages-item-icon-4.svg");
-}
-
-@include tablet {
-  .advantages__item--icon-1::before,
-  .advantages__item--icon-2::before,
-  .advantages__item--icon-3::before,
-  .advantages__item--icon-4::before {
-    position: absolute;
-    top: -130px;
-    left: 122px;
-    z-index: -1;
-    font-family: $oswald;
-    font-size: 280px;
-    font-weight: 400;
-    color: $ultra-gray;
-    line-height: 280px;
-  }
-
-  .advantages__item--icon-1::before {
-    content: "1";
-  }
-
-  .advantages__item--icon-2::before {
-    content: "2";
-  }
-
-  .advantages__item--icon-3::before {
-    content: "3";
-  }
-
-  .advantages__item--icon-4::before {
-    content: "4";
-  }
 }

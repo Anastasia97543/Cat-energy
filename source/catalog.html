@@ -18,11 +18,15 @@
             <source media="(min-width: 768px)" srcset="img/svg/logo-tablet.svg" type="image/svg+xml">
             <img src="img/svg/logo-mobile.svg" width="34" height="38" alt="Белый кот в рыжей суперодежде и маске">
           </picture>
-          <svg class="page-header__logo-title" xmlns="http://www.w3.org/2000/svg" width="101" height="18" aria-hidden="true">
-          <use href="img/svg/sprite.svg#header-logo"></use>
-          </svg>
+          <img
+            class="page-header__logo-title"
+            src="img/svg/cat-logo.svg"
+            width="101"
+            height="18"
+            alt="CAT ENERGY"
+          >
         </a>
-        <nav class="main-nav main-nav--closed main-nav--nojs"> <!-- класс main-nav-nojs - открытое мобильное меню при отключении js -->
+        <nav class="main-nav main-nav--closed main-nav--nojs">
         <button class="main-nav__toggle" type="button">
           <span class="visually-hidden">Открыть меню</span>
         </button>
@@ -42,7 +46,6 @@
   </header>
 
   <main class="page-main">
-
     <section class="catalog">
       <h2 class="catalog__title">Каталог продукции</h2>
       <div class="container catalog__container">
@@ -58,18 +61,17 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-1.html">Cat Energy Pro <br>&nbsp;500 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>500 г</dd>
-                <dt>Вкус</dt>
-                <dd>Курица</dd>
-                <dt>Цена</dt>
-                <dd>700 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">500 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Курица</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">700 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-1.html">Заказать</a>
           </li>
-
-<li class="catalog__item product">
+            <li class="catalog__item product">
             <a class="product__image-wrapper product__image-wrapper--item-2" href="product-2.html">
               <picture>
                 <source media="(min-width: 1440px)" srcset="img/raster/chicken-big-desktop@1x.png 1x, img/raster/chicken-big-desktop@2x.png 2x" type="image/png">
@@ -80,12 +82,12 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-2.html">Cat Energy Pro<br>&nbsp;1000 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>1000 г</dd>
-                <dt>Вкус</dt>
-                <dd>Курица</dd>
-                <dt>Цена</dt>
-                <dd>1000 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">1000 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Курица</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">1000 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-2.html">Заказать</a>
@@ -102,18 +104,17 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-3.html">Cat Energy Pro<br>&nbsp;500 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>500 г</dd>
-                <dt>Вкус</dt>
-                <dd>Рыба</dd>
-                <dt>Цена</dt>
-                <dd>700 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">500 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Рыба</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">700 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-3.html">Заказать</a>
           </li>
-
-          <li class="catalog__item product">
+            <li class="catalog__item product">
             <a class="product__image-wrapper product__image-wrapper--item-4" href="product-4.html">
               <picture>
                 <source media="(min-width: 1440px)" srcset="img/raster/fish-big-desktop@1x.png 1x, img/raster/fish-big-desktop@2x.png 2x" type="image/png">
@@ -124,18 +125,18 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-4.html">Cat Energy Pro<br>&nbsp;1000 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>1000 г</dd>
-                <dt>Вкус</dt>
-                <dd>Рыба</dd>
-                <dt>Цена</dt>
-                <dd>1000 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">1000 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Рыба</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">1000 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-4.html">Заказать</a>
           </li>
 
-<li class="catalog__item product">
+          <li class="catalog__item product">
             <a class="product__image-wrapper product__image-wrapper--item-5" href="product-5.html">
               <picture>
                 <source media="(min-width: 1440px)" srcset="img/raster/buckwheat-small-desktop@1x.png 1x, img/raster/buckwheat-small-desktop@2x.png 2x" type="image/png">
@@ -146,18 +147,17 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-5.html">Cat Energy Slim<br>&nbsp;500 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>500 г</dd>
-                <dt>Вкус</dt>
-                <dd>Гречка</dd>
-                <dt>Цена</dt>
-                <dd>400 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">500 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Гречка</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">400 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-5.html">Заказать</a>
           </li>
-
-          <li class="catalog__item product">
+            <li class="catalog__item product">
             <a class="product__image-wrapper product__image-wrapper--item-6" href="product-6.html">
               <picture>
                 <source media="(min-width: 1440px)" srcset="img/raster/buckwheat-big-desktop@1x.png 1x, img/raster/buckwheat-big-desktop@2x.png 2x" type="image/png">
@@ -168,12 +168,12 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-6.html">Cat Energy Slim<br>&nbsp;1000 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>1000 г</dd>
-                <dt>Вкус</dt>
-                <dd>Гречка</dd>
-                <dt>Цена</dt>
-                <dd>700 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">1000 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Гречка</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">700 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-6.html">Заказать</a>
@@ -190,18 +190,18 @@
             <div class="catalog__wrapper">
               <h3 class="product__title"><a href="product-7.html">Cat Energy Slim<br>&nbsp;500 г</a></h3>
               <dl class="product__info">
-                <dt>Масса</dt>
-                <dd>500 г</dd>
-                <dt>Вкус</dt>
-                <dd>Рис</dd>
-                <dt>Цена</dt>
-                <dd>500 Р.</dd>
+                <dt class="product__info-label">Масса</dt>
+                <dd class="product__info-value">500 г</dd>
+                <dt class="product__info-label">Вкус</dt>
+                <dd class="product__info-value">Рис</dd>
+                <dt class="product__info-label">Цена</dt>
+                <dd class="product__info-value">500 Р.</dd>
               </dl>
             </div>
             <a class="product__button button" href="product-7.html">Заказать</a>
           </li>
 
-<li class="catalog__item catalog__item--add  product product--add">
+          <li class="catalog__item catalog__item--add  product product--add">
             <h3 class="product__description">Показать еще 100500 товаров</h3>
             <p class="product__text">На самом деле вкусов гораздо больше!</p>
             <a class="product__button button button--gray" href="product.html">Показать все</a>
@@ -224,8 +224,7 @@
               </dl>
               <a class="extra__item-button button" href="extra-1.html">Заказать</a>
             </li>
-
-            <li class="extra__item">
+              <li class="extra__item">
               <h3 class="extra__item-title">Питьевая вода</h3>
               <dl class="extra__item-info">
                 <dt class="extra__item-information">5 литров</dt>
@@ -273,94 +272,76 @@
 
       <div class="contacts__container">
         <h2 class="visually-hidden">Карта</h2>
-
         <iframe class="contacts__interactive-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.58095197757!2d30.319410323390894!3d59.93909537160517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310fca145cc1%3A0x42b32648d8238007!2z0JHQvtC70YzRiNCw0Y8g0JrQvtC90Y7RiNC10L3QvdCw0Y8g0YPQuy4sIDE5LzgsINCh0LDQvdC60YIt0J_QtdGC0LXRgNCx0YPRgNCzLCAxOTExODY!5e0!3m2!1sru!2sru!4v1603140540112!5m2!1sru!2sru"
           width="320" height="362" allowfullscreen title="Офис компании по адресу ул. Большая Конюшенная 19/8, Санкт-Петербург">
         </iframe>
       </div>
     </section>
 
-      <section class="page-footer__links">
-        <div class="container page-footer__container">
-          <h2 class="visually-hidden">Cсылки и логотипы</h2>
-          <a
-            class="page-footer__logo"
-            href="index.html"
-            aria-label="Черные буквы Cat Energy"
+    <section class="page-footer__links">
+      <div class="container page-footer__container">
+        <h2 class="visually-hidden">Cсылки и логотипы</h2>
+        <a class="page-footer__logo" href="index.html" aria-label="Черные буквы Cat Energy">
+          <span class="visually-hidden">Логотип Cat Energy</span>
+          <img
+            class="page-footer__logo-title"
+            src="img/svg/cat-logo.svg"
+            width="100"
+            height="44"
+            alt="CAT ENERGY"
           >
-            <span class="visually-hidden">Логотип Cat Energy</span>
-            <img
-              class="page-footer__logo-title"
-              src="img/svg/cat-logo.svg"
-              width="100"
-              height="44"
-              alt="CAT ENERGY"
-            >
-          </a>
-
-      <div class="page-footer__social social">
-            <h2 class="visually-hidden">Мы в социальных сетях</h2>
-            <ul class="social__list">
-              <li class="social__item">
-                <a
-                  class="social__link"
-                  href="https://vk.com/htmlacademy"
-                  aria-label="логотип VK"
+        </a>
+        <div class="page-footer__social social">
+          <h2 class="visually-hidden">Мы в социальных сетях</h2>
+          <ul class="social__list">
+            <li class="social__item">
+              <a class="social__link" href="https://vk.com/htmlacademy" aria-label="Белый логотип VK в черной обводке">
+                <span class="visually-hidden">Вконтакте</span>
+                <img
+                  src="img/svg/vk-icon.svg"
+                  width="28"
+                  height="22"
+                  alt="VK"
                 >
-                  <span class="visually-hidden">Вконтакте</span>
-                  <img
-                    src="img/svg/vk-icon.svg"
-                    width="28"
-                    height="22"
-                    alt="VK"
-                  >
-                </a>
-              </li>
-              <li class="social__item">
-                <a
-                  class="social__link"
-                  href="https://www.youtube.com/htmlacademy"
-                  aria-label="логотип Youtube"
+              </a>
+            </li>
+            <li class="social__item">
+              <a class="social__link" href="#" aria-label="Белый логотип YouTube в черной обводке">
+                <span class="visually-hidden">Ютуб</span>
+                <img
+                  src="img/svg/youtube-icon.svg"
+                  width="28"
+                  height="22"
+                  alt="YouTube"
                 >
-                  <span class="visually-hidden">Ютуб</span>
-                  <img
-                    src="img/svg/youtube-icon.svg"
-                    width="28"
-                    height="22"
-                    alt="YouTube"
-                  >
-                </a>
-              </li>
-              <li class="social__item">
-                <a
-                  class="social__link"
-                  href="https://t.me/htmlacademy"
-                  aria-label="логотип telegram"
+              </a>
+            </li>
+            <li class="social__item">
+              <a class="social__link" href="https://t.me/htmlacademy" aria-label="Белый логотип Telegram в черной обводке">
+                <span class="visually-hidden">Телеграм</span>
+                <img
+                  src="img/svg/tg-icon.svg"
+                  width="28"
+                  height="22"
+                  alt="Telegram"
                 >
-                  <span class="visually-hidden">Телеграм</span>
-                  <img
-                    src="img/svg/tg-icon.svg"
-                    width="28"
-                    height="22"
-                    alt="Telegram"
-                  >
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          <a class="page-footer__copyright" href="https://htmlacademy.ru">
-            <span class="page-footer__copyright-name">HTML Academy</span>
-            <img
-              class="page-footer__copyright-icon"
-              src="img/svg/logo-footer.svg"
-              width="28"
-              height="35"
-              alt="Логотип HTML Academy"
-            >
-          </a>
+              </a>
+            </li>
+          </ul>
         </div>
-          </section>
-</footer>
+
+        <a class="page-footer__copyright" href="#" aria-label="Копирайт">
+          <span class="page-footer__copyright-name">HTML Academy</span>
+          <img
+            class="page-footer__copyright-icon"
+            src="img/svg/logo-footer.svg"
+            width="28"
+            height="35"
+            alt="Логотип HTML Academy"
+          >
+        </a>
+      </div>
+    </section>
+  </footer>
 </body>
 </html>

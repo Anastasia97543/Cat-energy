@@ -35,7 +35,7 @@
 }
 
 .example__container {
-  padding-top: 27px; // РѕС‚СЃС‚СѓРї РѕС‚ Р·Р°РіРѕР»РѕРІРєР°
+  padding-top: 27px; // отступ от заголовка
 
   @include tablet {
     padding-top: 43px;
@@ -236,7 +236,7 @@
 }
 
 .example__slider {
-  padding-bottom: 32px;
+  padding-bottom: 32px; // отступ до конца фона в блоке example
 
   @include tablet {
     padding-bottom: 70px;
